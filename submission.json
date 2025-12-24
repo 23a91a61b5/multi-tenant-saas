@@ -1,0 +1,18 @@
+{
+  "project_name": "Multi-Tenant SaaS Platform",
+  "backend_url": "http://localhost:5000",
+  "frontend_url": "http://localhost:3000",
+  "health_check_endpoint": "/api/health",
+  "testCredentials": {
+    "super_admin": {
+      "email": "superadmin@system.com",
+      "password": "Admin@123"
+    },
+    "tenant_admin": {
+      "email": "admin@demo.com",
+      "password": "Demo@123"
+    }
+  },
+  "docker_status": "database (healthy), backend (healthy), frontend (up)",
+  "database_initialization": "Automated via startup script (seed.js)"
+}
